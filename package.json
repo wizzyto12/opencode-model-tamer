@@ -1,0 +1,41 @@
+{
+  "name": "opencode-model-tamer",
+  "version": "1.0.0",
+  "description": "Behavioral enforcement plugin for OpenCode that forces weak models to use tools, verify before claiming completion, and avoid hallucination",
+  "main": "./index.js",
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ai-agent",
+    "behavioral-enforcement",
+    "tool-usage",
+    "weak-model",
+    "kimi",
+    "minimax",
+    "context-rot",
+    "hallucination-guard"
+  ],
+  "author": "Martin Shterev <martin.shterev9@gmail.com> (https://github.com/wizzyto12)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wizzyto12/opencode-model-tamer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wizzyto12/opencode-model-tamer/issues"
+  },
+  "homepage": "https://github.com/wizzyto12/opencode-model-tamer#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ]
+}

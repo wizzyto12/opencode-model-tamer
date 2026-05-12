@@ -1,0 +1,12 @@
+# Development files - never publish to npm
+test/
+example-opencode.json
+.gitignore
+.git/
+node_modules/
+*.log
+.DS_Store
+
+# Internal session/debug artifacts
+/tmp/
+debug-*.log
